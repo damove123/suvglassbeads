@@ -67,8 +67,8 @@ export const ContattiPage: React.FC = () => {
               </span>
             </div>
 
-            <div className="flex flex-1 flex-col justify-between p-7 sm:p-9">
-              <div className="space-y-5">
+            <div className="flex flex-1 flex-col p-7 sm:p-9">
+              <div className="flex flex-1 flex-col space-y-5">
                 <div>
                   <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#B89758]">
                     Sestiere di Castello
@@ -78,12 +78,12 @@ export const ContattiPage: React.FC = () => {
                   </h2>
                 </div>
 
-                <p className="text-sm leading-relaxed text-[#5C5555]">
+                <p className="text-sm leading-relaxed text-[#5C5555] lg:min-h-[5.75rem]">
                   Vendita al pubblico, appassionati e collezionisti di tutto il materiale e
                   delle perle già prodotte nel laboratorio storico di famiglia.
                 </p>
 
-                <div className="space-y-3 rounded-xl border border-[#B89758]/20 bg-[#FAF8F5] p-5 text-sm">
+                <div className="flex flex-1 flex-col justify-center space-y-3 rounded-xl border border-[#B89758]/20 bg-[#FAF8F5] p-5 text-sm lg:min-h-[156px]">
                   <div className="flex items-start gap-3">
                     <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#6E1E2A]" />
                     <div>
@@ -177,8 +177,8 @@ export const ContattiPage: React.FC = () => {
               </span>
             </div>
 
-            <div className="flex flex-1 flex-col justify-between p-7 sm:p-9">
-              <div className="space-y-5">
+            <div className="flex flex-1 flex-col p-7 sm:p-9">
+              <div className="flex flex-1 flex-col space-y-5">
                 <div>
                   <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#B89758]">
                     Sestiere di Cannaregio · Vicino Stazione Santa Lucia
@@ -188,14 +188,14 @@ export const ContattiPage: React.FC = () => {
                   </h2>
                 </div>
 
-                <p className="text-sm leading-relaxed text-[#5C5555]">
+                <p className="text-sm leading-relaxed text-[#5C5555] lg:min-h-[5.75rem]">
                   Lo spazio storico in cui Salvatore e Antonella hanno lavorato il vetro fino
                   al 2022, oggi trasformato in museo privato. Accoglie visite guidate alla
                   scoperta degli strumenti e dei materiali d&apos;epoca, oltre a corsi per
                   imparare l&apos;antico mestiere della lavorazione a lume.
                 </p>
 
-                <div className="space-y-3 rounded-xl border border-[#B89758]/20 bg-[#FAF8F5] p-5 text-sm">
+                <div className="flex flex-1 flex-col justify-center space-y-3 rounded-xl border border-[#B89758]/20 bg-[#FAF8F5] p-5 text-sm lg:min-h-[156px]">
                   <div className="flex items-start gap-3">
                     <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#6E1E2A]" />
                     <div>
