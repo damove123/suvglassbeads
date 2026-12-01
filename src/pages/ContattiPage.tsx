@@ -142,16 +142,17 @@ export const ContattiPage: React.FC = () => {
                 </div>
               </div>
 
-              {/* Mappa embedded */}
+              {/* Mappa Google Maps con puntino esatto su Salizada dei Greci 3467 */}
               <div className="mt-7 overflow-hidden rounded-xl border border-[#B89758]/25">
                 <iframe
                   title="Mappa Atelier Salizada dei Greci 3467, Venezia"
-                  src="https://www.openstreetmap.org/export/embed.html?bbox=12.3415%2C45.4328%2C12.3475%2C45.4368&layer=mapnik&marker=45.4348%2C12.3445"
-                  className="h-52 w-full border-0"
+                  src="https://maps.google.com/maps?q=Salizada+dei+Greci+3467,+30122+Venezia+VE,+Italy&hl=it&z=17&output=embed"
+                  className="h-56 w-full border-0"
                   loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
                 />
                 <a
-                  href="https://www.google.com/maps/search/?api=1&query=Salizada+dei+Greci+3467+Venezia"
+                  href="https://www.google.com/maps/search/?api=1&query=Salizada+dei+Greci+3467,+30122+Venezia+VE"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center justify-center gap-2 bg-[#FAF8F5] px-4 py-2.5 text-xs font-semibold uppercase tracking-[0.14em] text-[#6E1E2A] hover:bg-[#F3EFE8]"
@@ -250,16 +251,17 @@ export const ContattiPage: React.FC = () => {
                 </div>
               </div>
 
-              {/* Mappa embedded */}
+              {/* Mappa Google Maps con puntino esatto su Calle Priuli dei Cavaletti 97/D */}
               <div className="mt-7 overflow-hidden rounded-xl border border-[#B89758]/25">
                 <iframe
                   title="Mappa Ex Laboratorio e Museo Calle Priuli dei Cavaletti 97/D, Venezia"
-                  src="https://www.openstreetmap.org/export/embed.html?bbox=12.3195%2C45.4408%2C12.3260%2C45.4446&layer=mapnik&marker=45.4426%2C12.3227"
-                  className="h-52 w-full border-0"
+                  src="https://maps.google.com/maps?q=Calle+Priuli+dei+Cavaletti+97D,+30121+Venezia+VE,+Italy&hl=it&z=17&output=embed"
+                  className="h-56 w-full border-0"
                   loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
                 />
                 <a
-                  href="https://www.google.com/maps/search/?api=1&query=Calle+Priuli+dei+Cavaletti+97+D+Venezia"
+                  href="https://www.google.com/maps/search/?api=1&query=Calle+Priuli+dei+Cavaletti+97D,+30121+Venezia+VE"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center justify-center gap-2 bg-[#FAF8F5] px-4 py-2.5 text-xs font-semibold uppercase tracking-[0.14em] text-[#6E1E2A] hover:bg-[#F3EFE8]"
